@@ -149,4 +149,6 @@ pnpm tauri:build        # 构建发行版
 
 ## 许可证
 
-[MIT](LICENSE) © ChanceYu
+ChanceYu 的上游 CoPet 代码沿用 [MIT 许可证](LICENSE)。
+
+本分支中 JJ-zhang-92 的原创修改采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE-MITNC) 许可证。

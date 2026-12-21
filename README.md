@@ -149,4 +149,6 @@ Issues and PRs welcome. Start with [AGENTS.md](AGENTS.md) for setup and conventi
 
 ## License
 
-[MIT](LICENSE) © ChanceYu
+Upstream CoPet by ChanceYu remains under the [MIT License](LICENSE).
+
+Original changes by JJ-zhang-92 in this fork are licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE-MITNC).
